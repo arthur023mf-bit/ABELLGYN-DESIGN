@@ -1,0 +1,597 @@
+/*========================================================
+
+                ABELLGYN
+            ANIMATIONS.CSS
+
+Todas as animações do site ficam neste arquivo.
+
+========================================================*/
+
+
+/*========================================================
+                    FADE UP
+========================================================*/
+
+.fade-up{
+
+    animation:fadeUp .8s ease forwards;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/*========================================================
+                    FADE DOWN
+========================================================*/
+
+.fade-down{
+
+    animation:fadeDown .8s ease forwards;
+
+}
+
+@keyframes fadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/*========================================================
+                    FADE LEFT
+========================================================*/
+
+.fade-left{
+
+    animation:fadeLeft .8s ease forwards;
+
+}
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-80px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+
+/*========================================================
+                    FADE RIGHT
+========================================================*/
+
+.fade-right{
+
+    animation:fadeRight .8s ease forwards;
+
+}
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(80px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+
+/*========================================================
+                    FADE SCALE
+========================================================*/
+
+.fade-scale{
+
+    animation:fadeScale .8s ease forwards;
+
+}
+
+@keyframes fadeScale{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.85);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+/*========================================================
+                    LOGO
+========================================================*/
+
+.hero-logo{
+
+    animation:logoAnimation 1.5s ease;
+
+}
+
+@keyframes logoAnimation{
+
+    0%{
+
+        opacity:0;
+
+        transform:scale(.75);
+
+        filter:blur(20px);
+
+    }
+
+    100%{
+
+        opacity:1;
+
+        transform:scale(1);
+
+        filter:blur(0);
+
+    }
+
+}
+
+
+/*========================================================
+                    SETA
+========================================================*/
+
+.scroll-down{
+
+    animation:arrowFloat 2s infinite;
+
+}
+
+@keyframes arrowFloat{
+
+    0%{
+
+        transform:translate(-50%,0);
+
+    }
+
+    50%{
+
+        transform:translate(-50%,14px);
+
+    }
+
+    100%{
+
+        transform:translate(-50%,0);
+
+    }
+
+}
+
+
+/*========================================================
+                    PULSE
+========================================================*/
+
+.pulse{
+
+    animation:pulse 2.5s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.04);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+/*========================================================
+                    FLOAT
+========================================================*/
+
+.float{
+
+    animation:float 5s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/*========================================================
+                    BACKGROUND
+========================================================*/
+
+.background-image{
+
+    animation:backgroundZoom 18s ease-in-out infinite alternate;
+
+}
+
+@keyframes backgroundZoom{
+
+    from{
+
+        transform:scale(1.05);
+
+    }
+
+    to{
+
+        transform:scale(1.15);
+
+    }
+
+}
+
+
+/*========================================================
+                    GLOW
+========================================================*/
+
+.glow{
+
+    animation:glow 3s infinite alternate;
+
+}
+
+@keyframes glow{
+
+    from{
+
+        box-shadow:0 0 10px rgba(108,76,255,.15);
+
+    }
+
+    to{
+
+        box-shadow:
+
+        0 0 35px rgba(108,76,255,.5),
+
+        0 0 70px rgba(108,76,255,.25);
+
+    }
+
+}
+
+
+/*========================================================
+                BRILHO NOS CARDS
+========================================================*/
+
+.card::after{
+
+    animation:none;
+
+}
+
+.card:hover::after{
+
+    animation:shine .8s ease;
+
+}
+
+@keyframes shine{
+
+    from{
+
+        left:-80%;
+
+    }
+
+    to{
+
+        left:150%;
+
+    }
+
+}
+
+
+/*========================================================
+                HOVER BOTÃO
+========================================================*/
+
+.card:hover{
+
+    animation:cardHover .4s forwards;
+
+}
+
+@keyframes cardHover{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-12px);
+
+    }
+
+}
+
+
+/*========================================================
+                ROTAÇÃO SUAVE
+========================================================*/
+
+.rotate{
+
+    animation:rotateSlow 18s linear infinite;
+
+}
+
+@keyframes rotateSlow{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+
+/*========================================================
+                LOADER
+========================================================*/
+
+.loading-logo{
+
+    animation:loaderPulse 1.8s infinite;
+
+}
+
+@keyframes loaderPulse{
+
+    0%{
+
+        opacity:.4;
+
+        transform:scale(.95);
+
+    }
+
+    50%{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+    100%{
+
+        opacity:.4;
+
+        transform:scale(.95);
+
+    }
+
+}
+
+
+/*========================================================
+            REVELAÇÃO AO ROLAR
+========================================================*/
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:
+
+    opacity .8s,
+
+    transform .8s;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+/*========================================================
+            BOTÕES
+========================================================*/
+
+button{
+
+    transition:
+
+    transform .35s,
+
+    box-shadow .35s,
+
+    background .35s;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+}
+
+
+/*========================================================
+            LINKS
+========================================================*/
+
+a{
+
+    transition:.35s;
+
+}
+
+
+/*========================================================
+            IMAGENS
+========================================================*/
+
+img{
+
+    transition:
+
+    transform .45s,
+
+    filter .45s;
+
+}
+
+
+/*========================================================
+        DELAYS DE ANIMAÇÃO
+========================================================*/
+
+.delay-1{
+
+    animation-delay:.2s;
+
+}
+
+.delay-2{
+
+    animation-delay:.4s;
+
+}
+
+.delay-3{
+
+    animation-delay:.6s;
+
+}
+
+.delay-4{
+
+    animation-delay:.8s;
+
+}
+
+.delay-5{
+
+    animation-delay:1s;
+
+}
+
+
+/*========================================================
+            FIM DO ARQUIVO
+========================================================*/
